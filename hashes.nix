@@ -1,1 +1,1 @@
-{ dxvk = ""; proton-ge = "sha256-7cM21VOL7AihOmCjCN32tAYsCjnltcAdpif0TAi/WnE="; }
+{ dxvk = ""; proton-ge = "sha256-vIt61quhmVzYDyMukLGS26WlYyH6dT9s7cqmDlbanLU="; }
